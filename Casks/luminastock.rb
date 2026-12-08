@@ -1,7 +1,7 @@
 cask "luminastock" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.0"
+  version "1.4.2"
   sha256 :no_check
   # Tip: After publishing macOS DMGs on GitHub Releases, you can optionally replace `:no_check` with:
   # sha256 arm: "<arm64-dmg-sha256-from-SHA256SUMS.txt>",
